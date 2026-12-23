@@ -3,14 +3,88 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Xerus</title>
-<style>body{font:16px/1.55 system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f}</style>
+<title>Xerus — name your price, pick the best offer</title>
+<meta name="description" content="Rides, repairs, deliveries, food and shopping. Post what you need and what you'd pay; local partners send offers and you choose. Free on Google Play. Early access in Pakistan.">
+<meta property="og:title" content="Xerus — name your price, pick the best offer">
+<meta property="og:description" content="Post what you need and what you'd pay. Riders, drivers, shops and pros send offers. You pick by price, rating or time. Free, early access.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://badrpk.github.io/xerus-legal/">
+<style>
+:root{--g:#0b7a55;--gd:#075c40;--ink:#14201b;--mute:#5b6b64;--bg:#f4f7f5;--card:#fff;--y:#ffd24a}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:linear-gradient(160deg,var(--g),var(--gd));color:#fff;padding:3rem 1.25rem 3.5rem;text-align:center;border-radius:0 0 2rem 2rem}
+header h1{font-size:2.6rem;margin:.2rem 0 .4rem;letter-spacing:-.02em}
+header p{max-width:34rem;margin:0 auto;font-size:1.15rem;opacity:.95}
+.tag{display:inline-block;background:var(--y);color:#3a2c00;font-weight:700;font-size:.8rem;padding:.35rem .8rem;border-radius:2rem;margin-top:1rem;letter-spacing:.03em}
+.btns{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+.btn{display:inline-block;background:#fff;color:var(--gd);text-decoration:none;font-weight:700;padding:.85rem 1.3rem;border-radius:2rem}
+.btn.alt{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.8)}
+main{max-width:58rem;margin:0 auto;padding:2rem 1.25rem 3rem}
+h2{font-size:1.5rem;margin:2.2rem 0 1rem;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.card{background:var(--card);border-radius:1.2rem;padding:1.2rem 1.3rem;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card b{display:block;font-size:1.05rem;margin-bottom:.25rem}
+.card span{color:var(--mute)}
+.steps{counter-reset:s;list-style:none;padding:0;max-width:36rem;margin:0 auto}
+.steps li{counter-increment:s;background:var(--card);border-radius:1rem;padding:1rem 1rem 1rem 3.4rem;margin:.6rem 0;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:1rem;top:.9rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--g);color:#fff;font-weight:700;display:grid;place-items:center}
+.ur{direction:rtl;text-align:right;font-size:1.1rem}
+.note{max-width:40rem;margin:2rem auto 0;color:var(--mute);font-size:.92rem;text-align:center}
+footer{text-align:center;color:var(--mute);font-size:.9rem;padding:0 1rem 2.5rem}
+footer a{color:var(--gd)}
+</style>
 </head>
 <body>
-<h1>Xerus</h1>
-<ul>
- <li><a href="privacy.html">Privacy policy</a></li>
- <li><a href="delete-account.html">Delete your Xerus account</a></li>
-</ul>
+<header>
+ <div style="font-size:3rem">🛍️</div>
+ <h1>Xerus</h1>
+ <p>Rides, repairs, deliveries, food and shopping — <b>name your price, pick the best offer.</b></p>
+ <div class="tag">FREE · EARLY ACCESS · NO PAYMENT IN APP</div>
+ <div class="btns">
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.inceptorytech.xerus">Get Xerus on Google Play</a>
+  <a class="btn alt" href="https://play.google.com/store/apps/details?id=com.inceptorytech.xerus_delivery">Earn with Xerus Partner</a>
+ </div>
+</header>
+<main>
+ <h2>How it works</h2>
+ <ol class="steps">
+  <li><b>Say what you need and what you'd pay.</b> A ride, a plumber, a parcel, home-cooked food, a truck load.</li>
+  <li><b>Partners send offers.</b> Riders, drivers, shops and pros near you accept your price or offer theirs.</li>
+  <li><b>You choose.</b> Compare price, rating and time. Chat, then pay the partner directly.</li>
+ </ol>
+
+ <h2>One app for everyday needs</h2>
+ <div class="grid">
+  <div class="card"><b>🚗 Rides & intercity</b><span>Bike, rickshaw, car or van — in the city or to another city.</span></div>
+  <div class="card"><b>📦 Courier & moving</b><span>Parcels, house shifting, loaders and full truck loads.</span></div>
+  <div class="card"><b>🔧 Services at home</b><span>Mechanic, plumber, electrician, AC repair, solar, tutors and more.</span></div>
+  <div class="card"><b>🍲 Food & groceries</b><span>Restaurants, home cooking, tiffin and local shops.</span></div>
+  <div class="card"><b>💊 Pharmacy errands</b><span>Ask a rider to pick up medicine from a chemist near you.</span></div>
+  <div class="card"><b>🏭 Business & trade</b><span>Bulk quotes, freight forwarding, customs agents, cargo insurance quotes.</span></div>
+ </div>
+
+ <h2>Ask for what's missing — the app grows with you</h2>
+ <p style="text-align:center;max-width:38rem;margin:0 auto">Can't find a service? Tell Xerus in the app. Requests are reviewed automatically, and lawful, useful ones are switched on for everyone.</p>
+
+ <h2>For riders, drivers, shops and pros</h2>
+ <div class="grid">
+  <div class="card"><b>Free sign-up</b><span>Create a partner account in a minute. No invitation needed.</span></div>
+  <div class="card"><b>Choose your jobs</b><span>See requests in your city, send your price, and keep what you earn.</span></div>
+  <div class="card"><b>Build trust</b><span>Ratings and optional checks that other users verify help you win more work.</span></div>
+ </div>
+
+ <h2>اردو میں</h2>
+ <div class="card ur">
+  <p><b>زیرس — اپنی قیمت بتائیں، بہترین آفر چنیں۔</b></p>
+  <p>رائیڈ، مستری، پلمبر، الیکٹریشن، پارسل، سامان کی منتقلی، گھر کا کھانا اور دکانوں کی خریداری — بتائیں کیا چاہیے اور کتنے پیسے دینا چاہتے ہیں۔ قریب کے رائیڈر، ڈرائیور، دکاندار اور ماہرین آفر بھیجیں گے، آپ قیمت، ریٹنگ اور وقت دیکھ کر چنیں۔</p>
+  <p>رائیڈر، ڈرائیور یا ہنرمند ہیں؟ <b>زیرس پارٹنر</b> مفت ڈاؤن لوڈ کریں اور اپنے شہر کے کام حاصل کریں۔</p>
+ </div>
+
+ <p class="note">Xerus is in early access in Pakistan. There is no payment inside the app — you pay the partner directly. Partner availability varies by city while the network grows.</p>
+</main>
+<footer>
+ <a href="privacy.html">Privacy policy</a> · <a href="delete-account.html">Delete your account</a>
+</footer>
 </body>
 </html>
